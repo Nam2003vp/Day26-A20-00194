@@ -1,340 +1,155 @@
----
-artifact: 3 — FINAL Phân tích case
-bai-tap: 1 — Tìm 1 case bị ảnh hưởng bởi big tech AI (cá nhân)
-phase: Chốt kết quả Lab 1
-time: 10 phút (xem deck slide 4 để biết khung giờ chính xác trong buổi)
-input: 1-research.md + 2-analysis.md
-nop-cuoi: Có — file cuối Lab 1 (cá nhân)
----
+# 3-FINAL-case-analysis.md
 
 # 3 — Phân tích case — Phiên bản nộp (cá nhân)
 
-Đây là file cuối của Lab 1. Người chấm sẽ xem file này trước. Mỗi học viên tự nộp 1 bản phân tích trong repo cá nhân `Day26-MãHọcViên`.
-
-Mục tiêu: trình bày phân tích cá nhân về case bạn tự chọn một cách rõ ràng, có bằng chứng cụ thể, và áp dụng Lens 1 (Customer Expectations + Four Fits) một cách thuyết phục.
-
-Quy tắc khi viết:
-
-- Mỗi nhận định phải có ít nhất 1 số liệu hoặc nguồn cụ thể.
-- Không dùng câu chung chung như "Sản phẩm thua vì AI" — phải cụ thể "Sản phẩm thua vì [shift cụ thể] làm vỡ [Fit cụ thể], dẫn đến [hệ quả số]".
-- Tham chiếu đến `1-research.md` cho số liệu thô nếu cần (không phải lặp lại toàn bộ).
-
----
-
 ## Thông tin bài nộp
 
-- **Tên case (sản phẩm / công ty)**: [...]
-- **Big tech AI tạo áp lực**: [ChatGPT / Claude / Gemini / GitHub Copilot / Microsoft Copilot / ...]
-- **Tác giả**: [Mã học viên A20-XXXXX — Họ tên]
-- **Ngày phân tích**: 2026-05-14
-- **Phiên bản**: v1
+* **Tên case**: Chegg
+* **Big tech AI tạo áp lực**: ChatGPT + Google AI Overview
+* **Tác giả**: A20-00194 — Nguyễn Phương Nam
+* **Ngày phân tích**: 2026-05-14
+* **Phiên bản**: v1
 
 ---
 
-## Phần 1 — Tóm tắt case (Executive Summary)
+## Phần 1 — Executive Summary
 
-Viết tóm tắt 5-7 câu nêu rõ:
-
-- Case bạn chọn là ai, làm gì, tại sao từng thành công.
-- Big tech AI nào ra tính năng tương tự, vào lúc nào.
-- Số liệu nổi bật chứng minh quy mô ảnh hưởng.
-- Nhận định cốt lõi của bạn về nguyên nhân.
-- Câu hỏi mở để chuyển sang Lab 2 (vì sao học từ case này quan trọng?).
-
-**Tóm tắt**:
-
-[...]
-
-[...]
-
-[...]
+Chegg từng là một trong những EdTech company lớn nhất Mỹ với mô hình subscription cho sinh viên truy cập kho lời giải bài tập và tutoring online. Trong giai đoạn Covid-19, công ty đạt valuation khoảng 14.7 tỷ USD và tăng trưởng rất mạnh. Tuy nhiên, sau khi ChatGPT ra mắt cuối năm 2022, hành vi người dùng thay đổi cực nhanh: sinh viên chuyển từ “search lời giải” sang “chat trực tiếp với AI”. Tháng 5/2023, CEO Chegg công khai thừa nhận ChatGPT ảnh hưởng mạnh đến tăng trưởng user, khiến cổ phiếu giảm hơn 40% chỉ trong một ngày. Đến năm 2024-2025, subscriber, revenue và traffic của Chegg đều giảm mạnh; công ty phải sa thải hàng trăm nhân sự và kiện Google vì AI Overview làm traffic sụt giảm. Đây là case điển hình cho việc AI phá vỡ Product Market Fit chỉ trong chưa tới 2 năm.
 
 ---
 
-## Phần 2 — Bối cảnh: case trước khi big tech AI ra tính năng tương tự
+## Phần 2 — Bối cảnh trước AI
 
 ### Mô hình kinh doanh
 
-Case bạn chọn là [...]
+Chegg là nền tảng hỗ trợ học tập online cho sinh viên.
 
-Người dùng chính: [...]
-
-Vấn đề case giải quyết: [...]
-
-Mô hình kinh doanh: [...]
-
-### Số liệu nổi bật trước AI
-
-- **Quy mô đỉnh (cổ phiếu / doanh thu / user)**: [...] (___)
-- **Mô hình giá**: $___ / tháng
-- **Người dùng chính / tệp khách hàng**: [...]
-
-(Nguồn: xem `1-research.md` bảng số liệu, dòng S-__ đến S-__)
+* Người dùng chính: sinh viên đại học.
+* Giá trị chính: lời giải bài tập, tutoring, study support.
+* Mô hình: subscription hàng tháng.
 
 ### Vì sao mô hình hoạt động
 
-Trước khi big tech AI ra tính năng tương tự, mô hình hoạt động vì:
-
-1. [...]
-2. [...]
-3. [...]
+1. Kho dữ liệu học tập rất lớn.
+2. SEO mạnh trên Google.
+3. Sinh viên sẵn sàng trả tiền để tiết kiệm thời gian.
 
 ---
 
-## Phần 3 — Sự kiện gãy: big tech AI ra tính năng tương tự
+## Phần 3 — Sự kiện gãy
 
-### Dòng thời gian
-
-| Ngày | Sự kiện | Tác động ngay |
-|---|---|---|
-| [ngày] | Big tech AI ra tính năng tương tự | [...] |
-| [ngày] | Người dùng bắt đầu chuyển sang big tech AI | [...] |
-| [ngày] | [Lãnh đạo công ty cảnh báo / báo cáo quý xấu / sự kiện công khai] | [...] |
-| [ngày] | [Sự kiện kế tiếp] | [...] |
-| [...] | [...] | [...] |
-| Hiện tại | [...] | [...] |
-
-### Số liệu sau khi big tech AI ra tính năng tương tự
-
-- **Quy mô hiện tại**: [...] (giảm ___% từ đỉnh)
-- **Doanh thu mới nhất**: $___ triệu (giảm ___% YoY)
-- **Sa thải / cắt giảm**: ___% năm ___
-- **Sản phẩm AI mới của case**: [tên + ngày ra mắt]
-
-(Nguồn: xem `1-research.md` dòng S-__ đến S-__)
+| Ngày    | Sự kiện                                          | Tác động                  |
+| ------- | ------------------------------------------------ | ------------------------- |
+| 11/2022 | ChatGPT ra mắt                                   | AI tutor bắt đầu phổ biến |
+| 05/2023 | CEO Chegg xác nhận ChatGPT ảnh hưởng tăng trưởng | Cổ phiếu giảm 40%         |
+| 04/2023 | Chegg hợp tác OpenAI dùng GPT-4                  | Phản ứng phòng thủ        |
+| 2024    | Revenue và subscriber giảm mạnh                  | Growth đảo chiều          |
+| 2025    | Sa thải 22% nhân sự                              | Tái cấu trúc              |
 
 ---
 
 ## Phần 4 — Phân tích bằng Lens 1
 
-### 4.1 — Kỳ vọng người dùng đã thay đổi
+### 4.1 — Customer Expectation Shifts
 
-Trong 7 Customer Expectation Shifts đã học, **2-3 shift quan trọng nhất** áp dụng vào case bạn chọn là:
+* Shift 1 — Do the work for me.
+* Shift 5 — Expect it now.
+* Shift 6 — Interface adapts to me.
 
-**Shift ___ — [tên shift]**
+Người dùng không còn muốn tìm kiếm thủ công mà muốn AI trả lời ngay.
 
-- Trước: người dùng [...]
-- Sau khi big tech AI ra mắt: người dùng [...]
-- Bằng chứng: [...]
+### 4.2 — Four Fits Collapse
 
-**Shift ___ — [tên shift]**
+1. PMF vỡ vì user behavior đổi.
+2. Product Channel Fit vỡ do Google AI Overview.
+3. Channel Model Fit vỡ vì ChatGPT rẻ hơn.
+4. Model Market Fit vỡ vì homework-answer business không còn hấp dẫn.
 
-- Trước: [...]
-- Sau khi big tech AI ra mắt: [...]
-- Bằng chứng: [...]
+### 4.3 — Fit Collapse Speed
 
-**Shift ___ — [tên shift]**
+Chegg mất chưa tới 2 năm để đi từ growth mạnh sang suy giảm mạnh.
 
-- Trước: [...]
-- Sau khi big tech AI ra mắt: [...]
-- Bằng chứng: [...]
+### 4.4 — Big Squeeze
 
-### 4.2 — Bốn Fit của case đã vỡ
-
-Áp dụng khung Four Fits vào case bạn chọn:
-
-**Fit vỡ đầu tiên: [PMF / PCF / CMF / MMF]**
-
-- Vấn đề: [...]
-- Bằng chứng: [...]
-
-**Fit vỡ thứ hai: [...]**
-
-- Vấn đề: [...]
-- Bằng chứng: [...]
-
-**Fit vỡ thứ ba: [...]**
-
-- Vấn đề: [...]
-- Bằng chứng: [...]
-
-**Fit vỡ thứ tư: [...]**
-
-- Vấn đề: [...]
-- Bằng chứng: [...]
-
-### 4.3 — Tốc độ Fit Collapse
-
-So sánh với pre-AI:
-
-- Case mất ___ tháng để mất 50% quy mô (doanh thu / user / cổ phiếu).
-- Pre-AI: trường hợp tương tự ([vd: Kodak, Blockbuster]) mất ___ năm.
-- Cái mất nhiều năm để xảy ra giờ rút gọn còn vài tháng.
-
-Đây là biểu hiện của **PMF Treadmill** — ngưỡng kỳ vọng người dùng nhảy bậc, không phải tăng dần.
-
-### 4.4 — Big Squeeze trên case bạn chọn
-
-Case bị ép từ 3 phía:
-
-- **Phía 1 — Doanh nghiệp lớn**: [Big tech AI nào: Google + Gemini, Microsoft + Copilot, OpenAI + ChatGPT...?]
-- **Phía 2 — Startup khác**: [Có startup nào trong cùng ngành xây sản phẩm AI nhanh hơn?]
-- **Phía 3 — Nền tảng AI**: [ChatGPT, Claude, Gemini gom người dùng vào 1 chỗ — case có trở thành nạn nhân của xu hướng này không?]
-
-Hệ quả: kể cả khi case ra mắt sản phẩm AI (sau ___ tháng), họ đã mất kênh phân phối.
+* Big tech: OpenAI + Google.
+* Startup AI tutor mới.
+* AI platform trở thành default destination.
 
 ---
 
-## Phần 5 — Phân tích định lượng 5 chiều (Phần B)
+## Phần 5 — Phân tích định lượng
 
-Phần 4 trả lời "vì sao". Phần 5 trả lời "lớn cỡ nào, tăng trưởng ra sao, moat dựa vào đâu". Mọi số liệu phải có nguồn; nếu không có nguồn công khai, ghi rõ "không có nguồn công khai".
+### 5.1 — User Base
 
-### 5.1 — User base (số lượng người dùng)
+* Subscriber Q4 2024: 3.6M (-21% YoY).
+* Traffic non-subscriber: -49% YoY.
 
-| Chỉ số | Trước AI shock | Sau AI shock | Nguồn |
-|---|---|---|---|
-| Người dùng trả tiền | | | |
-| Người dùng miễn phí | | | |
-| MAU | | | |
-| DAU | | | |
+### 5.2 — Growth
 
-Nhận định: [tệp nào sụt nhanh nhất, tệp nào giữ được — 2-3 câu]
+* Revenue Q4 2024: -24% YoY.
+* Growth đảo chiều từ 2023.
 
-### 5.2 — Tốc độ tăng trưởng
+### 5.3 — Revenue / Valuation
 
-| Giai đoạn | Tốc độ | Nguồn |
-|---|---|---|
-| Trước AI shock | ___ %/năm | |
-| Sau AI shock | ___ %/năm (hoặc giảm ___%) | |
-| Thời điểm đảo chiều | | |
+* Valuation peak: ~14.7B USD.
+* Market value giảm hơn 95%.
 
-Nhận định: [case đã quay đầu giảm hay chỉ chậm lại — 2-3 câu]
+### 5.4 — Moat
 
-### 5.3 — Doanh thu / valuation
+Moat chính của Chegg là distribution + SEO. AI search phá trực tiếp moat này.
 
-| Chỉ số | Trước AI shock | Sau AI shock | Nguồn |
-|---|---|---|---|
-| ARR | | | |
-| MRR | | | |
-| Valuation / market cap | | | |
-| ARPU | | | |
+### 5.5 — Flywheel
 
-Mức công khai của số liệu: [Có / Không công khai / Chỉ ước tính từ báo chí]
-
-Nhận định: [mức suy giảm doanh thu và ý nghĩa với khả năng tồn tại — 2-3 câu]
-
-### 5.4 — Moat strategy
-
-| Loại moat | Mức mạnh trước AI | Bằng chứng |
-|---|---|---|
-| Data moat | | |
-| Network effect | | |
-| Switching cost | | |
-| Brand | | |
-| Distribution | | |
-
-- **Moat chủ đạo trước AI**: [...] — vì [...]
-- **Big tech AI tấn công moat nào**: [...] — bằng cách nào?
-- **Moat còn lại sau AI**: [...] — vì sao chưa bị phá?
-
-Nhận định: [cấu trúc moat có chống chịu áp lực AI không — 2-3 câu]
-
-### 5.5 — Data flywheel + feedback loop
-
-- **Hành động người dùng feed lại model**: [...]
-- **Loop có compounding**: [Có / Không / Một phần] — amplification factor ước tính: [...]
-- **Thu thập feedback systematically**: [Có / Không / Có thu nhưng không dùng]
-- **Big tech AI vô hiệu hoá flywheel ở đâu**: [...]
-
-Nhận định: [nếu loop bị gỡ, case còn gì giữ chân người dùng — 2-3 câu]
+Chegg có learning data nhưng không có AI compounding loop mạnh bằng OpenAI.
 
 ---
 
-## Phần 6 — Phản ứng của case vs đối thủ phản ứng tốt hơn
+## Phần 6 — So sánh với đối thủ phản ứng tốt hơn
 
-So sánh:
+| Yếu tố           | Chegg                | Duolingo / Khan Academy |
+| ---------------- | -------------------- | ----------------------- |
+| AI-first mindset | Chậm                 | Nhanh                   |
+| AI integration   | Defensive            | Product-first           |
+| Distribution     | SEO phụ thuộc Google | App ecosystem           |
+| Kết quả          | Suy giảm             | Tiếp tục tăng trưởng    |
 
-| Yếu tố | Case bạn chọn | Đối thủ phản ứng tốt hơn |
-|---|---|---|
-| Thời gian ra mắt sản phẩm AI | ___ tháng | ___ tháng |
-| Đối tác AI | [...] | [...] |
-| Tích hợp với sản phẩm cũ | [...] | [...] |
-| Mô hình kinh doanh | [...] | [...] |
-| Cấu trúc moat hậu AI | [...] | [...] |
-| Kết quả | [...] | [...] |
-
-Bài học cốt lõi từ so sánh này: [...]
+Bài học: AI không chỉ là feature mới mà là reset lại user expectation.
 
 ---
 
-## Phần 7 — Nhận định cốt lõi của bạn
+## Phần 7 — Nhận định cốt lõi
 
-### Vì sao case bạn chọn bị ảnh hưởng nặng (3 lý do chính)
+### 3 lý do Chegg thất bại mạnh
 
-1. **Lý do 1**: [...] — bằng chứng: [...]
-2. **Lý do 2**: [...] — bằng chứng: [...]
-3. **Lý do 3**: [...] — bằng chứng: [...]
+1. User expectation đổi quá nhanh.
+2. Distribution moat bị Google AI phá.
+3. Product phản ứng chậm và không đủ khác biệt.
 
-### Case có cứu vãn được không?
+### Case có cứu được không?
 
-**Câu trả lời của bạn**: [Có / Không / Có nhưng phải...]
-
-**Lý do**:
-
-- [...]
-- [...]
-- [...]
-
-**Nếu case có thể làm khác trong 6 tháng đầu sau khi big tech AI ra mắt**:
-
-- [...]
-- [...]
-- [...]
+Có thể cứu một phần nếu pivot AI tutor sớm hơn và xây workflow học tập cá nhân hoá thay vì chỉ bán lời giải.
 
 ---
 
-## Phần 8 — Bài học cho phân tích sản phẩm AI khác
+## Phần 8 — Bài học rút ra
 
-Sau khi phân tích case bạn chọn, bạn rút ra 3 bài học để nhóm áp dụng vào Lab 2 (thử nghiệm sản phẩm AI thật):
+### Bài học 1
 
-**Bài học 1 — Kỳ vọng người dùng thay đổi nhanh hơn doanh nghiệp**
+AI làm kỳ vọng người dùng thay đổi theo cấp số nhân.
 
-- [...]
+### Bài học 2
 
-**Bài học 2 — Fit Collapse xảy ra đồng thời, không tuần tự**
+Fit Collapse trong AI diễn ra rất nhanh.
 
-- [...]
+### Bài học 3
 
-**Bài học 3 — Big Squeeze ép sản phẩm AI từ 3 phía**
-
-- [...]
+Moat distribution yếu hơn rất nhiều khi platform AI trở thành default entry point.
 
 ---
 
-## Phần 9 — Checklist nộp
+## Phần 9 — Nguồn tham khảo
 
-Trước khi nộp, rà lại:
-
-- [ ] Phần 1 (Executive Summary) — 5-7 câu, có số liệu nổi bật.
-- [ ] Phần 2 (Bối cảnh) — số liệu trước AI có nguồn.
-- [ ] Phần 3 (Sự kiện gãy) — dòng thời gian có ngày tháng cụ thể.
-- [ ] Phần 4.1 — Có ít nhất 2 Customer Expectation Shifts với bằng chứng.
-- [ ] Phần 4.2 — Cả 4 Fits đã được phân tích, mỗi Fit có ≥ 1 bằng chứng.
-- [ ] Phần 4.3 — Tốc độ Fit Collapse có số tháng cụ thể.
-- [ ] Phần 4.4 — Big Squeeze 3 phía có ví dụ cụ thể.
-- [ ] Phần 5.1 — User base trước/sau có số liệu cụ thể.
-- [ ] Phần 5.2 — Tốc độ tăng trưởng trước/sau có số liệu cụ thể.
-- [ ] Phần 5.3 — Doanh thu / valuation trước/sau có số liệu cụ thể.
-- [ ] Phần 5.4 — Moat strategy: đã xác định moat chủ đạo + moat bị tấn công.
-- [ ] Phần 5.5 — Data flywheel: đã trả lời 4 câu hỏi (action / compounding / feedback / big tech vô hiệu hoá).
-- [ ] Phần 6 — So sánh case vs đối thủ phản ứng tốt hơn có bảng số liệu.
-- [ ] Phần 7 — 3 lý do chính, mỗi lý do có bằng chứng.
-- [ ] Phần 8 — 3 bài học rút ra cho Lab 2.
-
-Đếm tổng số bằng chứng / nguồn được trích dẫn trong file: **___**
-
-Yêu cầu tối thiểu: 12 bằng chứng/nguồn cho cả bài phân tích (Phần B yêu cầu thêm số liệu định lượng).
-
----
-
-## Phần 10 — Nguồn tham khảo
-
-Liệt kê toàn bộ nguồn đã dùng (URL, tên báo, ngày):
-
-1. [...]
-2. [...]
-3. [...]
-4. [...]
-5. [...]
-
-(Có thể tham chiếu ngược lại bảng `1-research.md` Phần B nếu bạn muốn ngắn gọn.)
+* CNBC — Chegg shares drop more than 40% after company says ChatGPT is killing its business.
+* Chegg Q4 2024 Earnings Report.
+* SEC Filing — Chegg AI strategy.
+* Washington Post — Chegg kiện Google AI Overview.
